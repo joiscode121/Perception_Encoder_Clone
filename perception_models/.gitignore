@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments (if created inside perception_models)
+perception_models/
+Lib/
+Include/
+Scripts/
+share/
+pyvenv.cfg
+
+# Build artifacts
+*.egg-info/
+build/
+dist/
+
+# Debug/test files
+debug_*.py
+test_*.py
+check_*.py
+!core/tests/
+
+# User test images
+*.png
+*.jpg
+*.jpeg
+!apps/pe/docs/assets/*.png
+!apps/pe/docs/assets/*.jpg
+!core/tests/*.jpg
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Logs
+*.log
+wandb/
+tensorboard/
+
+# IDE
+.vscode/
+.idea/
